@@ -2,6 +2,75 @@
  "v": 1,
  "groups": [
   {
+   "en": "Start here",
+   "ar": "ابدأ من هنا",
+   "lessons": [
+    {
+     "id": "A2",
+     "en": "First sign-in",
+     "ar": "أول دخول",
+     "seconds": {
+      "en": 90,
+      "ar": 111
+     },
+     "video": {
+      "en": "SgGrQw98cPo",
+      "ar": "ZHmbKDhW5Tg"
+     }
+    },
+    {
+     "id": "A3",
+     "en": "Find your way around",
+     "ar": "التنقل في البرنامج",
+     "seconds": {
+      "en": 150,
+      "ar": 196
+     },
+     "video": {
+      "en": "67_kGYdWj5E",
+      "ar": "cddrDyHvlAo"
+     }
+    },
+    {
+     "id": "A4",
+     "en": "Your business details",
+     "ar": "بيانات منشأتك",
+     "seconds": {
+      "en": 130,
+      "ar": 165
+     },
+     "video": {
+      "en": "mrn58ZbX8Sc",
+      "ar": "WzdmsTBfSiE"
+     }
+    },
+    {
+     "id": "A5",
+     "en": "VAT and e-invoicing",
+     "ar": "الضريبة والفوترة الإلكترونية",
+     "seconds": {
+      "en": 143,
+      "ar": 189
+     },
+     "video": {
+      "en": "vSTB7KmNwAc",
+      "ar": "Ob7ryWbAzGQ"
+     }
+    },
+    {
+     "id": "A6",
+     "en": "Add an item and sell it",
+     "ar": "إضافة صنف وبيعه",
+     "seconds": {
+      "en": 77
+     },
+     "video": {
+      "en": "z6-PAf6okBQ"
+     }
+    }
+   ]
+  },
+  {
    "en": "Modules and the other applications",
    "ar": "الأقسام والتطبيقات الأخرى",
    "lessons": [
