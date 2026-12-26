@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "groups": [
+  {
+   "en": "Modules and the other applications",
+   "ar": "الأقسام والتطبيقات الأخرى",
+   "lessons": [
+    {
+     "id": "K11",
+     "en": "Daftar App",
+     "ar": "تطبيق دفتر",
+     "seconds": {
+      "en": 136
+     },
+     "video": {
+      "en": "eVh62K3fggg"
+     }
+    }
+   ]
+  }
+ ]
+}
