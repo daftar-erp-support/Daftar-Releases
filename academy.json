@@ -62,10 +62,99 @@
      "en": "Add an item and sell it",
      "ar": "إضافة صنف وبيعه",
      "seconds": {
-      "en": 77
+      "en": 77,
+      "ar": 87
      },
      "video": {
-      "en": "z6-PAf6okBQ"
+      "en": "z6-PAf6okBQ",
+      "ar": "1Po9Q-HyW9o"
+     }
+    }
+   ]
+  },
+  {
+   "en": "Items",
+   "ar": "الأصناف",
+   "lessons": [
+    {
+     "id": "B1",
+     "en": "Add an item",
+     "ar": "إضافة صنف",
+     "seconds": {
+      "en": 101,
+      "ar": 119
+     },
+     "video": {
+      "en": "KcaDCqp_dw8",
+      "ar": "MxITVmiHB30"
+     }
+    }
+   ]
+  },
+  {
+   "en": "Point of sale",
+   "ar": "نقطة البيع",
+   "lessons": [
+    {
+     "id": "C2",
+     "en": "A cash sale",
+     "ar": "بيع نقدي",
+     "seconds": {
+      "en": 82,
+      "ar": 97
+     },
+     "video": {
+      "en": "3jwMUDYxaCM",
+      "ar": "qB-lFszvD1s"
+     }
+    },
+    {
+     "id": "C7",
+     "en": "Return at the till",
+     "ar": "مرتجع من نقطة البيع",
+     "seconds": {
+      "en": 123,
+      "ar": 142
+     },
+     "video": {
+      "en": "ix9NAbLGALs",
+      "ar": "2MFgpgu14e8"
+     }
+    }
+   ]
+  },
+  {
+   "en": "Purchases and suppliers",
+   "ar": "المشتريات والموردون",
+   "lessons": [
+    {
+     "id": "E2",
+     "en": "Purchase invoice",
+     "ar": "فاتورة شراء",
+     "seconds": {
+      "en": 130,
+      "ar": 163
+     },
+     "video": {
+      "en": "XQqcdkZzwQ0",
+      "ar": "7diIOxq5LzI"
+     }
+    }
+   ]
+  },
+  {
+   "en": "Stock",
+   "ar": "المخزون",
+   "lessons": [
+    {
+     "id": "F2",
+     "en": "Opening stock",
+     "ar": "مخزون أول المدة",
+     "seconds": {
+      "en": 103
+     },
+     "video": {
+      "en": "N2eXJ0UcT7s"
      }
     }
    ]
