@@ -96,6 +96,19 @@
    "ar": "نقطة البيع",
    "lessons": [
     {
+     "id": "C1",
+     "en": "Open the shift",
+     "ar": "فتح الوردية",
+     "seconds": {
+      "en": 60,
+      "ar": 73
+     },
+     "video": {
+      "en": "E-L6oRuR03w",
+      "ar": "tTw_6riCwCE"
+     }
+    },
+    {
      "id": "C2",
      "en": "A cash sale",
      "ar": "بيع نقدي",
@@ -109,6 +122,19 @@
      }
     },
     {
+     "id": "C3",
+     "en": "Card, split and credit",
+     "ar": "بنك وتقسيم وآجل",
+     "seconds": {
+      "en": 120,
+      "ar": 156
+     },
+     "video": {
+      "en": "iBAh3-X3O9Y",
+      "ar": "XqEQWjR3VpQ"
+     }
+    },
+    {
      "id": "C7",
      "en": "Return at the till",
      "ar": "مرتجع من نقطة البيع",
@@ -119,6 +145,49 @@
      "video": {
       "en": "ix9NAbLGALs",
       "ar": "2MFgpgu14e8"
+     }
+    },
+    {
+     "id": "C10",
+     "en": "Close the shift and the day",
+     "ar": "إغلاق الوردية واليوم",
+     "seconds": {
+      "en": 125,
+      "ar": 151
+     },
+     "video": {
+      "en": "KxCq8hqYobc",
+      "ar": "AlpFbdmVAgU"
+     }
+    }
+   ]
+  },
+  {
+   "en": "Sales and customers",
+   "ar": "المبيعات والعملاء",
+   "lessons": [
+    {
+     "id": "D2",
+     "en": "Sales invoice",
+     "ar": "فاتورة بيع",
+     "seconds": {
+      "en": 88,
+      "ar": 104
+     },
+     "video": {
+      "en": "1QeGwYcyuVc",
+      "ar": "8C2HkNr2CWU"
+     }
+    },
+    {
+     "id": "D4",
+     "en": "Sales return",
+     "ar": "مرتجع بيع",
+     "seconds": {
+      "en": 94
+     },
+     "video": {
+      "en": "hlt5IqjgIjw"
      }
     }
    ]
@@ -151,10 +220,12 @@
      "en": "Opening stock",
      "ar": "مخزون أول المدة",
      "seconds": {
-      "en": 103
+      "en": 103,
+      "ar": 122
      },
      "video": {
-      "en": "N2eXJ0UcT7s"
+      "en": "N2eXJ0UcT7s",
+      "ar": "fGrRyPc15f4"
      }
     }
    ]
