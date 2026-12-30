@@ -88,6 +88,32 @@
       "en": "KcaDCqp_dw8",
       "ar": "MxITVmiHB30"
      }
+    },
+    {
+     "id": "B2",
+     "en": "Units: piece, box, carton",
+     "ar": "الوحدات",
+     "seconds": {
+      "en": 120,
+      "ar": 142
+     },
+     "video": {
+      "en": "HnOJKRaRRg4",
+      "ar": "IjztaszxEOo"
+     }
+    },
+    {
+     "id": "B12",
+     "en": "Print labels",
+     "ar": "طباعة الملصقات",
+     "seconds": {
+      "en": 68,
+      "ar": 82
+     },
+     "video": {
+      "en": "827-SIE6oAg",
+      "ar": "ECmdWrnMg3M"
+     }
     }
    ]
   },
@@ -184,10 +210,12 @@
      "en": "Sales return",
      "ar": "مرتجع بيع",
      "seconds": {
-      "en": 94
+      "en": 94,
+      "ar": 107
      },
      "video": {
-      "en": "hlt5IqjgIjw"
+      "en": "hlt5IqjgIjw",
+      "ar": "UsZTpKi1xb4"
      }
     }
    ]
@@ -208,6 +236,19 @@
       "en": "XQqcdkZzwQ0",
       "ar": "7diIOxq5LzI"
      }
+    },
+    {
+     "id": "E5",
+     "en": "Purchase return",
+     "ar": "مرتجع شراء",
+     "seconds": {
+      "en": 103,
+      "ar": 120
+     },
+     "video": {
+      "en": "WA78C4xrN_M",
+      "ar": "yU_dGYVOSbw"
+     }
     }
    ]
   },
@@ -226,6 +267,30 @@
      "video": {
       "en": "N2eXJ0UcT7s",
       "ar": "fGrRyPc15f4"
+     }
+    },
+    {
+     "id": "F6",
+     "en": "Stock count at the desk",
+     "ar": "الجرد من المكتب",
+     "seconds": {
+      "en": 105,
+      "ar": 127
+     },
+     "video": {
+      "en": "jBiFzncWlM8",
+      "ar": "gzlxJ2L-3-s"
+     }
+    },
+    {
+     "id": "F8",
+     "en": "Stock balance and ledger",
+     "ar": "رصيد المخزون وحركته",
+     "seconds": {
+      "en": 121
+     },
+     "video": {
+      "en": "71fgzOvYSx8"
      }
     }
    ]
