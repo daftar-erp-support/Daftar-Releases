@@ -161,6 +161,30 @@
      }
     },
     {
+     "id": "C4",
+     "en": "Discounts and prices",
+     "ar": "الخصم والسعر",
+     "seconds": {
+      "en": 145
+     },
+     "video": {
+      "en": "bufsCadcRkU"
+     }
+    },
+    {
+     "id": "C5",
+     "en": "Hold and recall",
+     "ar": "تعليق واسترجاع",
+     "seconds": {
+      "en": 86,
+      "ar": 105
+     },
+     "video": {
+      "en": "V2CLGK6B_Lg",
+      "ar": "sypJHYmF1h8"
+     }
+    },
+    {
      "id": "C7",
      "en": "Return at the till",
      "ar": "مرتجع من نقطة البيع",
@@ -171,6 +195,19 @@
      "video": {
       "en": "ix9NAbLGALs",
       "ar": "2MFgpgu14e8"
+     }
+    },
+    {
+     "id": "C9",
+     "en": "Receipt, reprint, drawer",
+     "ar": "الإيصال والدرج",
+     "seconds": {
+      "en": 129,
+      "ar": 158
+     },
+     "video": {
+      "en": "o76QzbIqbr0",
+      "ar": "NES888FuUgc"
      }
     },
     {
@@ -192,6 +229,19 @@
    "en": "Sales and customers",
    "ar": "المبيعات والعملاء",
    "lessons": [
+    {
+     "id": "D1",
+     "en": "Customers",
+     "ar": "العملاء",
+     "seconds": {
+      "en": 90,
+      "ar": 104
+     },
+     "video": {
+      "en": "XSN-nxIeZ1E",
+      "ar": "nLXSk9ZGFVg"
+     }
+    },
     {
      "id": "D2",
      "en": "Sales invoice",
@@ -224,6 +274,19 @@
    "en": "Purchases and suppliers",
    "ar": "المشتريات والموردون",
    "lessons": [
+    {
+     "id": "E1",
+     "en": "Suppliers",
+     "ar": "الموردون",
+     "seconds": {
+      "en": 75,
+      "ar": 85
+     },
+     "video": {
+      "en": "flYRKKN71dE",
+      "ar": "vYGis0CIMZk"
+     }
+    },
     {
      "id": "E2",
      "en": "Purchase invoice",
@@ -287,10 +350,12 @@
      "en": "Stock balance and ledger",
      "ar": "رصيد المخزون وحركته",
      "seconds": {
-      "en": 121
+      "en": 121,
+      "ar": 146
      },
      "video": {
-      "en": "71fgzOvYSx8"
+      "en": "71fgzOvYSx8",
+      "ar": "qjRRxJw8iJE"
      }
     }
    ]
