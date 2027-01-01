@@ -103,6 +103,19 @@
      }
     },
     {
+     "id": "B6",
+     "en": "One item's stock and history",
+     "ar": "مخزون الصنف وحركته",
+     "seconds": {
+      "en": 87,
+      "ar": 106
+     },
+     "video": {
+      "en": "IhqPvZShPf4",
+      "ar": "Ab11LqrI1l0"
+     }
+    },
+    {
      "id": "B12",
      "en": "Print labels",
      "ar": "طباعة الملصقات",
@@ -165,10 +178,12 @@
      "en": "Discounts and prices",
      "ar": "الخصم والسعر",
      "seconds": {
-      "en": 145
+      "en": 145,
+      "ar": 177
      },
      "video": {
-      "en": "bufsCadcRkU"
+      "en": "bufsCadcRkU",
+      "ar": "Paa_9rrSs9E"
      }
     },
     {
@@ -195,6 +210,17 @@
      "video": {
       "en": "ix9NAbLGALs",
       "ar": "2MFgpgu14e8"
+     }
+    },
+    {
+     "id": "C8",
+     "en": "A customer pays an old debt",
+     "ar": "سداد دين عميل",
+     "seconds": {
+      "en": 59
+     },
+     "video": {
+      "en": "_haiafd-qR8"
      }
     },
     {
@@ -330,6 +356,45 @@
      "video": {
       "en": "N2eXJ0UcT7s",
       "ar": "fGrRyPc15f4"
+     }
+    },
+    {
+     "id": "F3",
+     "en": "Receipt and issue",
+     "ar": "إدخال وصرف",
+     "seconds": {
+      "en": 113,
+      "ar": 132
+     },
+     "video": {
+      "en": "kmrIzapFILE",
+      "ar": "Hsw1-6zQeXA"
+     }
+    },
+    {
+     "id": "F4",
+     "en": "Transfer",
+     "ar": "نقل بين المستودعات",
+     "seconds": {
+      "en": 84,
+      "ar": 99
+     },
+     "video": {
+      "en": "OpBEAURfn1M",
+      "ar": "AyZgR2xkHjA"
+     }
+    },
+    {
+     "id": "F5",
+     "en": "Damage",
+     "ar": "الإتلاف",
+     "seconds": {
+      "en": 129,
+      "ar": 153
+     },
+     "video": {
+      "en": "8TOoRkGayCk",
+      "ar": "dm0m9okT0no"
      }
     },
     {
