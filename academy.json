@@ -69,6 +69,45 @@
       "en": "z6-PAf6okBQ",
       "ar": "1Po9Q-HyW9o"
      }
+    },
+    {
+     "id": "A7",
+     "en": "Filter a list or a report",
+     "ar": "تصفية قائمة أو تقرير",
+     "seconds": {
+      "en": 101,
+      "ar": 132
+     },
+     "video": {
+      "en": "VJ0JxKZ0kgQ",
+      "ar": "0XeEYwReGfs"
+     }
+    },
+    {
+     "id": "A8",
+     "en": "Watch the lessons in Daftar",
+     "ar": "مشاهدة الدروس داخل دفتر",
+     "seconds": {
+      "en": 53,
+      "ar": 63
+     },
+     "video": {
+      "en": "dX2ODSvMY0g",
+      "ar": "WEWzNVPPiLw"
+     }
+    },
+    {
+     "id": "A9",
+     "en": "Get unsaved work back",
+     "ar": "استرجاع عمل لم يُحفظ",
+     "seconds": {
+      "en": 120,
+      "ar": 144
+     },
+     "video": {
+      "en": "S8qdVq9D8-s",
+      "ar": "MXJVMJFulV8"
+     }
     }
    ]
   },
@@ -100,6 +139,30 @@
      "video": {
       "en": "HnOJKRaRRg4",
       "ar": "IjztaszxEOo"
+     }
+    },
+    {
+     "id": "B3",
+     "en": "Several barcodes",
+     "ar": "عدة باركودات",
+     "seconds": {
+      "en": 81,
+      "ar": 96
+     },
+     "video": {
+      "en": "5T8brS5uHdY",
+      "ar": "o8lkOCTTh0o"
+     }
+    },
+    {
+     "id": "B4",
+     "en": "Flavours",
+     "ar": "النكهات",
+     "seconds": {
+      "en": 128
+     },
+     "video": {
+      "en": "PkK-aL6Oqbk"
      }
     },
     {
@@ -217,10 +280,12 @@
      "en": "A customer pays an old debt",
      "ar": "سداد دين عميل",
      "seconds": {
-      "en": 59
+      "en": 59,
+      "ar": 65
      },
      "video": {
-      "en": "_haiafd-qR8"
+      "en": "_haiafd-qR8",
+      "ar": "piVOpKev3ZA"
      }
     },
     {
